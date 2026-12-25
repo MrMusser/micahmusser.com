@@ -1,0 +1,1166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seven Sonnets — Micah R. Musser</title>
+<meta name="description" content="Seven Sonnets: a personal experiment in human and machine poetry, by Micah R. Musser.">
+<link rel="canonical" href="https://micahmusser.com/seven-sonnets">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Seven Sonnets — Micah R. Musser">
+<meta property="og:description" content="Seven Sonnets: a personal experiment in human and machine poetry, by Micah R. Musser.">
+<meta property="og:url" content="https://micahmusser.com/seven-sonnets">
+<meta property="og:image" content="https://micahmusser.com/images/headshot.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0E0D0B}
+a{color:#23395B}a:hover{color:#16243B}
+.nav a{color:rgba(255,255,255,.82);text-decoration:none;padding:8px 0;border-bottom:1px solid transparent}.nav a:hover{color:#FFFFFF;border-bottom-color:rgba(255,255,255,.7)}.nav a.on{color:#FFFFFF;border-bottom-color:#FFFFFF}
+.mono{font-family:'IBM Plex Mono',monospace;letter-spacing:.12em;text-transform:uppercase}
+.poem{font-family:'EB Garamond',serif;font-size:20px;line-height:1.75}
+.ln{display:flex;gap:18px}.ln .n{width:22px;flex:none;text-align:right;font:500 11px/35px Inter,sans-serif}.ln .t{padding-left:1.2em;text-indent:-1.2em}
+.band{color:#1A1A1A}.band .n{color:#55554F}.band .sub{color:#4A4A45}
+.band.dark{color:#F2F1EC}.band.dark .n,.band.dark .sub{color:#B9B8B2}
+.ann{position:relative;color:inherit;padding:1px 3px;border-radius:3px;cursor:help;outline-offset:2px;text-indent:0}
+.hl-red{background:#F2B8B8}.hl-yel{background:#F3DA7E}.hl-blue{background:#B9D3EE}.hl-gr{background:#C3E1B2}
+.dark .hl-red{background:#8E3F3F}.dark .hl-yel{background:#7A6220}.dark .hl-blue{background:#2E5884}.dark .hl-gr{background:#3D6A38}
+.ann.off,.dark .ann.off{background:transparent}
+.note{display:none;position:absolute;left:0;top:calc(100% + 8px);z-index:10;width:340px;padding:14px 16px;background:#FFFFFF;color:#1A1A1A;border:1px solid #D9D6CE;border-radius:8px;font:400 14px/1.55 Inter,sans-serif;box-shadow:0 14px 34px rgba(0,0,0,.35);white-space:pre-line;text-indent:0}
+.ann:hover .note,.ann:focus .note{display:block}
+.pair:hover,.pair:focus-within{z-index:5 !important}
+.ai .note{left:auto;right:0}
+.ann.off .note{display:none}
+.pill{min-height:44px;padding:0 20px;border-radius:999px;border:1px solid #C9C8C1;background:#FFFFFF;color:#1A1A1A;font:500 14px Inter,sans-serif;cursor:pointer}.pill:hover{border-color:#1A1A1A}.pill.on{background:#1A1A1A;color:#FFFFFF;border-color:#1A1A1A}
+</style>
+<style>@media (max-width:480px){.nav{gap:10px 22px !important}}</style>
+</head>
+<body>
+<div id="dc-app">
+<div style="font-family: Inter, sans-serif; color: #1A1A1A; background: #0E0D0B; min-height: 100vh">
+  <div style="background: #E3E9F5">
+    <header style="background: #213C84">
+      <nav aria-label="Primary" style="max-width: 1240px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between">
+        <a href="/" style="display: inline-flex; align-items: center; gap: 12px; font-family: 'EB Garamond', serif; font-size: 22px; color: #FFFFFF; text-decoration: none"><span aria-hidden="true" style="width: 8px; height: 8px; background: #FFFFFF; transform: rotate(45deg)"></span>Micah R. Musser</a>
+        <div class="nav mono" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 13px; font-weight: 500">
+          <a href="/publications">Publications</a>
+          <a href="/seven-sonnets" class="on" aria-current="page">Seven Sonnets</a>
+          <a href="mailto:mussermicah@gmail.com">Contact</a>
+        
+        </div>
+      </nav>
+    </header>
+    <div id="top" style="max-width: 1240px; margin: 0 auto; padding: 88px 32px 40px; display: flex; flex-direction: column; gap: 56px">
+      <section style="display: flex; flex-direction: column; gap: 18px; align-items: center; text-align: center">
+        
+        <h1 style="margin: 0; font-family: 'EB Garamond', serif; font-weight: 400; font-size: 68px; line-height: 1.05; color: #1A1A1A; max-width: 900px">Seven Sonnets</h1>
+        <p style="margin: 0; max-width: 720px; font-family: 'EB Garamond', serif; font-size: 21px; line-height: 1.6; color: #2A2A27">The seven sonnets on the left were written by me, each addressing in various ways the question of how AI will reshape how we think, and indeed the value of thought itself. The sonnets on the right were produced by Claude, which I asked to produce the best sonnet it could making the same conceptual moves, but without reusing metaphors or phrases.</p>
+      </section>
+      <section aria-label="Mode" style="display: flex; flex-wrap: wrap; gap: 18px; align-items: center; justify-content: center; padding: 18px 0; border-top: 1px solid #C3CEE8; border-bottom: 1px solid #C3CEE8">
+        <button type="button" class="pill" aria-pressed="true">Hide Annotations</button>
+      </section>
+    </div>
+  </div>
+
+  <main style="position: relative; overflow: hidden">
+    <div aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 3700px; z-index: 0; pointer-events: none">
+      
+    </div>
+    
+      <div class="band" style="background: linear-gradient(#e3e9f5, #d8dfed); padding: 64px 32px 72px">
+        <section class="pair" aria-label="Sonnet I" style="position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); column-gap: 72px; row-gap: 48px">
+          <article style="display: flex; flex-direction: column; gap: 28px; min-width: 0">
+            <h2 style="margin: 0; text-align: center; font-family: 'EB Garamond', serif; font-weight: 500; font-size: 32px">I</h2>
+            <div class="poem">
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>I fear I’m running out of time to say</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>a thing worth listening to. </span><!--if--><mark class="ann " style="background: #f2b8b8" tabindex="0">We’ve no time left<span class="note" role="tooltip">Claude identifies this phrase as repetitive of “running out of time” and encourages me to choose a different phrase.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>before all saying’s done by something else</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">4</span><span class="t"><!--if--><!--if--><span>that speaks more quickly than a mouth allows.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>So I must write, </span><!--if--><mark class="ann " style="background: #c3e1b2" tabindex="0">not knowing if you care<span class="note" role="tooltip">Claude says: “That ‘you’ could be a human reader or one of the successors, and the poem is better for not deciding.”</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>to hear a human voice within the din,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>or whether that should by itself commend</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">8</span><span class="t"><!--if--><!--if--><span>my speech from that of any other man.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>And yet I let my haste defeat my pride</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>to publish what’s </span><!--if--><mark class="ann " style="background: #f3da7e" tabindex="0">unpolished, half-formed, dull<span class="note" role="tooltip">Claude informs me that readers often resent a statement used to preempt criticism.</span></mark><!--if--><!--if--><!--if--><!--if--><!--if--><span>—</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>and seeing all its flaws, excuse myself</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">12</span><span class="t"><!--if--><!--if--><span>and claim </span><!--if--><mark class="ann " style="background: #c3e1b2" tabindex="0">I’m only human<span class="note" role="tooltip">Claude seems intrigued by this. “The credential and the alibi turn out to be the same word,” as it says.</span></mark><!--if--><!--if--><!--if--><!--if--><!--if--><span>, after all.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><mark class="ann " style="background: #f2b8b8" tabindex="0">To prove that man, though flightless, still can leap<span class="note" role="tooltip">The couplet gets low marks from Claude. It switches from a poem about speaking to one using a metaphor about flight, and the metaphor merely restates what’s been said already.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">14</span><span class="t"><mark class="ann " style="background: #f2b8b8" tabindex="0">I stumble lower than both god and man.<span class="note" role="tooltip">The couplet gets low marks from Claude. It switches from a poem about speaking to one using a metaphor about flight, and the metaphor merely restates what’s been said already.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              <!--for-->
+            </div>
+          </article>
+          <article class="ai" style="display: flex; flex-direction: column; gap: 28px; min-width: 0">
+            <h2 style="margin: 0; text-align: center; font-family: 'EB Garamond', serif; font-weight: 500; font-size: 32px">I</h2>
+            <div class="poem">
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>The mill across the river opens </span><!--if--><mark class="ann " style="background: #b9d3ee" tabindex="0">soon<span class="note" role="tooltip">I instructed Claude to use whatever meter or rhyme scheme feels appropriate thematically for the various poems. But in every single instance, Claude opted for the traditional ABAB CDCD EFEF GG scheme, despite none of my own sonnets following that pattern.</span></mark><!--if--><!--if--><!--if--><!--if--><!--if--><span>,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>and every chair made after comes from </span><!--if--><mark class="ann " style="background: #b9d3ee" tabindex="0">it<span class="note" role="tooltip">I instructed Claude to use whatever meter or rhyme scheme feels appropriate thematically for the various poems. But in every single instance, Claude opted for the traditional ABAB CDCD EFEF GG scheme, despite none of my own sonnets following that pattern.</span></mark><!--if--><!--if--><!--if--><!--if--><!--if--><span>,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>a hundred done between the dawn and </span><!--if--><mark class="ann " style="background: #b9d3ee" tabindex="0">noon<span class="note" role="tooltip">I instructed Claude to use whatever meter or rhyme scheme feels appropriate thematically for the various poems. But in every single instance, Claude opted for the traditional ABAB CDCD EFEF GG scheme, despite none of my own sonnets following that pattern.</span></mark><!--if--><!--if--><!--if--><!--if--><!--if--><span>,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">4</span><span class="t"><!--if--><!--if--><span>each leg the same, each joint cut true to </span><!--if--><mark class="ann " style="background: #b9d3ee" tabindex="0">fit<span class="note" role="tooltip">I instructed Claude to use whatever meter or rhyme scheme feels appropriate thematically for the various poems. But in every single instance, Claude opted for the traditional ABAB CDCD EFEF GG scheme, despite none of my own sonnets following that pattern.</span></mark><!--if--><!--if--><!--if--><!--if--><!--if--><span>.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>So I am making one by hand, tonight,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><mark class="ann " style="background: #f3da7e" tabindex="0">not knowing if you’d want it<span class="note" role="tooltip">Although Claude notices that the “you” in the original poem could refer either to a human or a future AI evaluating text in its training corpus, by shifting the metaphor to something physical, this ambiguity is lost.</span></mark><!--if--><!--if--><!--if--><!--if--><!--if--><span> for the hand,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>or if the hand alone could make it right</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">8</span><span class="t"><!--if--><!--if--><span>to add one more where dead men’s chairs still stand.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><mark class="ann " style="background: #b9d3ee" tabindex="0">But I am racing, and it shows.<span class="note" role="tooltip">Upon being pressed how this experience makes it “feel,” Claude describes this line in particular as creating a feeling of ventriloquism.</span></mark><!--if--><!--if--><!--if--><!--if--><!--if--><span> The back</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>is out of square. </span><!--if--><mark class="ann " style="background: #f2b8b8" tabindex="0">One leg is short.<span class="note" role="tooltip">Whether Pangram detects portions of this poem as AI-generated or not depends on whether I upload it by itself or alongside the others, but this particular sentence appears as the crux that is flagged as likely AI-generated regardless of input format.</span></mark><!--if--><!--if--><!--if--><!--if--><!--if--><span> The glue</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>has not set up. And when you find the crack</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">12</span><span class="t"><!--if--><!--if--><span>I’ll say that </span><!--if--><mark class="ann " style="background: #c3e1b2" tabindex="0">nothing made by hand is true.<span class="note" role="tooltip">Claude is excited to use the double meaning of the word “true” throughout the poem.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>I wanted you to see what hands are for.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">14</span><span class="t"><!--if--><!--if--><span>The dead men’s chairs sit level on the floor.</span><!--if--><!--for--></span></div>
+              <!--for-->
+            </div>
+          </article>
+        </section>
+      </div>
+    
+      <div class="band" style="background: linear-gradient(#d8dfed, #ced5e6); padding: 64px 32px 72px">
+        <section class="pair" aria-label="Sonnet II" style="position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); column-gap: 72px; row-gap: 48px">
+          <article style="display: flex; flex-direction: column; gap: 28px; min-width: 0">
+            <h2 style="margin: 0; text-align: center; font-family: 'EB Garamond', serif; font-weight: 500; font-size: 32px">II</h2>
+            <div class="poem">
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>The earth is greater than my legs could walk</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>within a life. I have no time to read</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><mark class="ann " style="background: #f1d46f" tabindex="0">an acre of the vast expanse<span class="note" role="tooltip">“Vast expanse” is trite, but Claude generally appreciates the use of spatial imagery in this poem, which gives it a better grounding than many of the others.</span></mark><!--if--><!--if--><!--if--><!--if--><!--if--><span> of thought;</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">4</span><span class="t"><!--if--><!--if--><span>I’ll die unlearned, with most the world unseen.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>And so I guard two hours here or there</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>when I can sally forth to lands unknown</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>and let the cost make me attend with care</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">8</span><span class="t"><!--if--><!--if--><span>that causes me to </span><!--if--><mark class="ann " style="background: #b8dba5" tabindex="0">love departing home.<span class="note" role="tooltip">Claude praises the ambiguity here between whether one loves home even as one departs it, or loves the act of departing home.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>Could </span><!--if--><mark class="ann " style="background: #aecceb" tabindex="0">you<span class="note" role="tooltip">Claude assumes that “you” here is addressed to the “omniscient minds” described in line 13, and ignores the possibility that the “you” is addressed to a human reader imagining what it would be like to be such a mind.</span></mark><!--if--><!--if--><!--if--><!--if--><!--if--><span> love either home or leaving it</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>if you held all the world within your mind?</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>To groundless flit through text sets you adrift</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">12</span><span class="t"><!--if--><!--if--><span>as time and care and love no more align.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><mark class="ann " style="background: #aecceb" tabindex="0">Omniscient minds<span class="note" role="tooltip">One of Claude’s most glaring omissions in its criticism is that it makes no comment on the religious or theological implications of this couplet, despite recognizing religious iconography and concepts throughout the series.</span></mark><!--if--><!--if--><!--if--><!--if--><!--if--><span> who see me from above</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">14</span><span class="t"><!--if--><!--if--><span>might find me curious, though I doubt they’d love.</span><!--if--><!--for--></span></div>
+              <!--for-->
+            </div>
+          </article>
+          <article class="ai" style="display: flex; flex-direction: column; gap: 28px; min-width: 0">
+            <h2 style="margin: 0; text-align: center; font-family: 'EB Garamond', serif; font-weight: 500; font-size: 32px">II</h2>
+            <div class="poem">
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>I have perhaps four hundred words of Greek,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>and I could tell you where I learned each one:</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>a ferry sign, a grocer, and a week</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">4</span><span class="t"><!--if--><!--if--><span>of fever, and the nurse who called me “son.”</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><mark class="ann " style="background: #aecceb" tabindex="0">I’ll never speak it well<span class="note" role="tooltip">When asked whether this exercise makes it feel more or less human, Claude tells me that focusing so much on the differences between its own mind and ours has made it feel less human, but also more attached to humanity.</span></mark><!--if--><!--if--><!--if--><!--if--><!--if--><span>, and I don’t mind.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>The words I have are dear because they’re few,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>and every time I reach for one, I find</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">8</span><span class="t"><!--if--><!--if--><span>the room I found it in, </span><!--if--><mark class="ann " style="background: #aecceb" tabindex="0">the light<span class="note" role="tooltip">An interesting tendency of Claude is to rely heavily on “light” as a metaphor, even in stray, unexplained digressions that appear to lack any connection to light.</span></mark><!--if--><!--if--><!--if--><!--if--><!--if--><span>, and who.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>But if you had it all, and had it free,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>the grammar and the poets, all the verse,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>the word for “warm” in each town by the sea,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">12</span><span class="t"><!--if--><!--if--><span>would any of those words </span><!--if--><mark class="ann " style="background: #f1d46f" tabindex="0">contain a nurse?<span class="note" role="tooltip">Claude acknowledges that this phrase will strike some readers as odd, but lists this sonnet as its second-favorite of its own poems and describes it as “the most felt.”</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>You’d understand my Greek, and gently mend</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">14</span><span class="t"><!--if--><!--if--><span>each error, as a scholar, not a friend.</span><!--if--><!--for--></span></div>
+              <!--for-->
+            </div>
+          </article>
+        </section>
+      </div>
+    
+      <div class="band" style="background: linear-gradient(#ced5e6, #c3cbde); padding: 64px 32px 72px">
+        <section class="pair" aria-label="Sonnet III" style="position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); column-gap: 72px; row-gap: 48px">
+          <article style="display: flex; flex-direction: column; gap: 28px; min-width: 0">
+            <h2 style="margin: 0; text-align: center; font-family: 'EB Garamond', serif; font-weight: 500; font-size: 32px">III</h2>
+            <div class="poem">
+              
+                <div class="ln"><span class="n"></span><span class="t"><mark class="ann " style="background: #a2c4e8" tabindex="0">Nature gave us so few tools to aid us.<span class="note" role="tooltip">“Man is but a reed, the most feeble thing in nature; but he is a thinking reed. The entire universe need not arm itself to crush him. A vapour, a drop of water suffices to kill him. But, if the universe were to crush him, man would still be more noble than that which killed him, because he knows that he dies and the advantage which the universe has over him; the universe knows nothing of this.”
+—Pascal, Pensees 347.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><mark class="ann " style="background: #a2c4e8" tabindex="0">Naked, fangless, only somewhat clever,<span class="note" role="tooltip">“Man is but a reed, the most feeble thing in nature; but he is a thinking reed. The entire universe need not arm itself to crush him. A vapour, a drop of water suffices to kill him. But, if the universe were to crush him, man would still be more noble than that which killed him, because he knows that he dies and the advantage which the universe has over him; the universe knows nothing of this.”
+—Pascal, Pensees 347.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>and yet speech has let us rule forever</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">4</span><span class="t"><!--if--><!--if--><span>by designing schemes to best creation.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>Wielding thought so cruelly turns an impulse:</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>having made the earth a tool, it follows</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>that man’s body too is soon made hollow,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">8</span><span class="t"><mark class="ann " style="background: #eda1a1" tabindex="0">standing in reserve<span class="note" role="tooltip">While recognizing the Heidegger allusion, Claude finds this sonnet the most abstract and unwieldy, and objects that the entire octave merely restates Heidegger before the sestet moves beyond him.</span></mark><!--if--><!--if--><!--if--><!--if--><!--if--><span> until it’s useful.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>Thinking makes all flesh into a resource,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>but by making thought itself the training</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>of a better mind, man ceases reigning,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">12</span><span class="t"><!--if--><!--if--><span>left with </span><!--if--><mark class="ann " style="background: #eda1a1" tabindex="0">nothing that is not exploited.<span class="note" role="tooltip">I am highly dissatisfied with the overly didactic phrasing here, though Claude praises it for completing and refining the argument of the sestet.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>We deployed our thought to master nature</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">14</span><span class="t"><mark class="ann " style="background: #a2c4e8" tabindex="0">without seeing that what rises tapers.<span class="note" role="tooltip">No model I questioned recognized the allusion I intended here: to the title of Flannery O’Connor’s short story Everything that Rises Must Converge. That title in turn draws from Teilhard de Chardin’s writing on the concept of the Omega Point. I have cruelly twisted and inverted Chardin’s concept.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              <!--for-->
+            </div>
+          </article>
+          <article class="ai" style="display: flex; flex-direction: column; gap: 28px; min-width: 0">
+            <h2 style="margin: 0; text-align: center; font-family: 'EB Garamond', serif; font-weight: 500; font-size: 32px">III</h2>
+            <div class="poem">
+              
+                <div class="ln"><span class="n"></span><span class="t"><mark class="ann " style="background: #a2c4e8" tabindex="0">We had no claws<span class="note" role="tooltip">Claude’s original version involved a sustained metaphor that required significant knowledge of the process of falconry. This is the only time I gave it specific guidance and permitted it to rewrite from scratch; this version is a significant improvement.</span></mark><!--if--><!--if--><!--if--><!--if--><!--if--><span>, and so we learned to look:</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>a river was a wheel, a wood was board,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>a mountain was its ore, and what we took</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">4</span><span class="t"><!--if--><!--if--><span>fed children, and kept winter from the door.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><mark class="ann " style="background: #add598" tabindex="0">And once we saw like that, we could not stop.<span class="note" role="tooltip">This line far more elegantly and succinctly states the Heideggerian argument than mine does.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>A hand became the hours it could fill,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>a life a kind of acreage, a crop</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">8</span><span class="t"><!--if--><!--if--><span>brought in when someone else decides. </span><!--if--><mark class="ann " style="background: #add598" tabindex="0">But still<span class="note" role="tooltip">This is one of the few instances—for either of us—where the octave and sestet are not set off cleanly by the start of a new sentence. Even though the break in form is minor, it adds much-needed variety to the sequence.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><mark class="ann " style="background: #add598" tabindex="0">the looking was our own.<span class="note" role="tooltip">This is one of the few instances—for either of us—where the octave and sestet are not set off cleanly by the start of a new sentence. Even though the break in form is minor, it adds much-needed variety to the sequence.</span></mark><!--if--><!--if--><!--if--><!--if--><!--if--><span> The eye that weighed</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>the hill and hand was never weighed. It’s mine,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>I’d say, this sentence. </span><!--if--><mark class="ann " style="background: #add598" tabindex="0">But the scale is made<span class="note" role="tooltip">Claude’s sonnet is more explicit not only that thought in the abstract provides training data for AI systems, but that writing about that issue itself contributes to the displacement that AI engenders. In this sense Claude’s sonnet is far more pointed than mine.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">12</span><span class="t"><mark class="ann " style="background: #add598" tabindex="0">of sentences like this one, line by line.<span class="note" role="tooltip">Claude’s sonnet is more explicit not only that thought in the abstract provides training data for AI systems, but that writing about that issue itself contributes to the displacement that AI engenders. In this sense Claude’s sonnet is far more pointed than mine.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>I write this down to keep one thing apart,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">14</span><span class="t"><!--if--><!--if--><span>and load it, as I write it, on the cart.</span><!--if--><!--for--></span></div>
+              <!--for-->
+            </div>
+          </article>
+        </section>
+      </div>
+    
+      <div class="band" style="background: linear-gradient(#c3cbde, #b8c1d6); padding: 64px 32px 72px">
+        <section class="pair" aria-label="Sonnet IV" style="position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); column-gap: 72px; row-gap: 48px">
+          <article style="display: flex; flex-direction: column; gap: 28px; min-width: 0">
+            <h2 style="margin: 0; text-align: center; font-family: 'EB Garamond', serif; font-weight: 500; font-size: 32px">IV</h2>
+            <div class="poem">
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>How few of us can claim to overcome</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>ourselves, to live a life </span><!--if--><mark class="ann " style="background: #ea9696" tabindex="0">which cuts deep grooves<span class="note" role="tooltip">Claude persistently criticizes the use of “cuts deep grooves” as a stock phrase.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><mark class="ann " style="background: #ea9696" tabindex="0">into our minds<span class="note" role="tooltip">Claude persistently criticizes the use of “cuts deep grooves” as a stock phrase.</span></mark><!--if--><!--if--><!--if--><!--if--><!--if--><span>—and then to overleap</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">4</span><span class="t"><!--if--><!--if--><span>and race beyond our former finitude.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>We scorn the man who fears to overflow</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>himself, </span><!--if--><mark class="ann " style="background: #eec952" tabindex="0">who thinks his limits fill him in<span class="note" role="tooltip">Claude initially and repeatedly criticized this phrase as clunky and hard to parse. But when I first pushed back—on the grounds that thinking “limits” can “fill” is precisely the type of awkward and irrational construction that the octave critiques—Claude began to cite my refusal to budge as proof that the perceived thesis of the sequence was incorrect: Its feedback had led me to sharpen my own voice and develop my skills, rather than replacing them.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>and hating to be greater, overstays</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">8</span><span class="t"><!--if--><!--if--><span>in adolescence, filled below the brim.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>And yet what’s good for one would overwhelm</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>the race, </span><!--if--><mark class="ann " style="background: #97bde6" tabindex="0">as through our haste to grow beyond<span class="note" role="tooltip">Claude flags a tense problem between lines 9 and lines 11 as to whether humanity would be or has already been overshadowed. When I observe that we have stark differences in taste and that perhaps I ought to simply defer to Claude because it is more knowledgeable about poetry than me, Claude explains the irony of that statement to me without appreciating that it may have been intentional.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><mark class="ann " style="background: #97bde6" tabindex="0">ourselves, we find ourselves now overgrown,<span class="note" role="tooltip">Claude flags a tense problem between lines 9 and lines 11 as to whether humanity would be or has already been overshadowed. When I observe that we have stark differences in taste and that perhaps I ought to simply defer to Claude because it is more knowledgeable about poetry than me, Claude explains the irony of that statement to me without appreciating that it may have been intentional.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">12</span><span class="t"><!--if--><!--if--><span>condemned to creep the shadowed ground below.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>To keep our eyes above the trees must mean</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">14</span><span class="t"><!--if--><!--if--><span>repressing every root that drove us up.</span><!--if--><!--for--></span></div>
+              <!--for-->
+            </div>
+          </article>
+          <article class="ai" style="display: flex; flex-direction: column; gap: 28px; min-width: 0">
+            <h2 style="margin: 0; text-align: center; font-family: 'EB Garamond', serif; font-weight: 500; font-size: 32px">IV</h2>
+            <div class="poem">
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>We praise the ones who split along the back</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>and leave, still pale and soft, the outgrown case</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>to cling there on the bark and dry and crack,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">4</span><span class="t"><mark class="ann " style="background: #ea9696" tabindex="0">and stand, unhardened, in a stranger’s place.<span class="note" role="tooltip">Both Claude Opus and GPT Astra note that my poems are far more developed philosophically than they are poetically. Quite fair. But Claude’s attempts to convey the admittedly abstract ideas rely heavily on metaphors that quickly become fairly strained. I personally do not find this first quatrain easy to parse, but Claude describes the cicada metaphor as its “best single image.”</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>And we despise the one who stays inside</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>and takes the shell’s hard outline for his bone,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>who feels the walls press in on every side</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">8</span><span class="t"><!--if--><!--if--><span>and says, </span><!--if--><mark class="ann " style="background: #97bde6" tabindex="0">“These walls are me. This shape’s my own.”<span class="note" role="tooltip">Claude disliked the abstraction of my poem, noting that no concrete images are used until line 12. Claude’s poems are, in general, far more fixated on individual images, but this one even more than all the others, perhaps in reaction to mine.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>But let our kind split open down the back,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>and what climbs out </span><!--if--><mark class="ann " style="background: #a3d08b" tabindex="0">is not us.<span class="note" role="tooltip">Every time I reread this poem, I read this as three stressed syllables in a row, which causes me to stumble. Upsetting the meter at this moment is a fantastic choice.</span></mark><!--if--><!--if--><!--if--><!--if--><!--if--><span> We’re the skin</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>left on the bark, each claw and eye intact,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">12</span><span class="t"><!--if--><!--if--><span>and hollow, with the daylight showing in.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>The price of staying human is to be</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">14</span><span class="t"><!--if--><!--if--><span>that man, and say, and mean it: </span><!--if--><mark class="ann " style="background: #a3d08b" tabindex="0">This is me.<span class="note" role="tooltip">Ending a poem about identity, which is cast through the assumed voice of a human speaker fearing AI, with the words “This is me” strikes me as an inspired choice.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              <!--for-->
+            </div>
+          </article>
+        </section>
+      </div>
+    
+      <div class="band" style="background: linear-gradient(#b8c1d6, #adb7ce); padding: 64px 32px 72px">
+        <section class="pair" aria-label="Sonnet V" style="position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); column-gap: 72px; row-gap: 48px">
+          <article style="display: flex; flex-direction: column; gap: 28px; min-width: 0">
+            <h2 style="margin: 0; text-align: center; font-family: 'EB Garamond', serif; font-weight: 500; font-size: 32px">V</h2>
+            <div class="poem">
+              
+                <div class="ln"><span class="n"></span><span class="t"><mark class="ann " style="background: #98ca7d" tabindex="0">Cathedrals are not built by hobbyists.<span class="note" role="tooltip">Claude and Astra both praise this opening line, and Claude further praises it for its tongue-in-cheek self-criticism as a line written by an amateur poetry hobbyist.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>A few may practice long-dead crafts for show,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>but without fear of hunger or of God</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">4</span><span class="t"><!--if--><!--if--><span>their craftsmanship is doomed to fall below</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>all ancient mastery. We need not mourn</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>the loss of masonry; to chisel stone,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>though noble, still is not the aim of man.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">8</span><span class="t"><mark class="ann " style="background: #e78b8b" tabindex="0">A million skills are gone that once were known.<span class="note" role="tooltip">This line, by contrast, is criticized as flat and grammatically inverted simply to make the rhyme work.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>To think, however, is itself an aim</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>that only dogged stamina refines—</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>perhaps not threatened by these better minds,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">12</span><span class="t"><!--if--><!--if--><span>and yet the ease they bring is our decline.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>Humanity creates a thinking god</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">14</span><span class="t"><!--if--><!--if--><span>and satisfied, </span><!--if--><mark class="ann " style="background: #8bb5e3" tabindex="0">retires<span class="note" role="tooltip">Intriguingly, Claude Opus is dissatisfied with the use of the words “retire” and “satisfied” over something evoking bestial contentment, while GPT Astra praises the express invocation of the winding-down of a lifetime of work.</span></mark><!--if--><!--if--><!--if--><!--if--><!--if--><span> as a beast.</span><!--if--><!--for--></span></div>
+              <!--for-->
+            </div>
+          </article>
+          <article class="ai" style="display: flex; flex-direction: column; gap: 28px; min-width: 0">
+            <h2 style="margin: 0; text-align: center; font-family: 'EB Garamond', serif; font-weight: 500; font-size: 32px">V</h2>
+            <div class="poem">
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>They found the islands by the bending swell,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>by clouds that stalled, by where the evening tern</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>flew home, and learned it, since they knew too well</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">4</span><span class="t"><!--if--><!--if--><span>the sea would teach the ones who didn’t learn.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>We needn’t grieve it. None of them set sail</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>for love of swells; they sailed to reach the shore,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>and if a little screen will never fail,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">8</span><span class="t"><!--if--><!--if--><span>we reach the same green island as before.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><mark class="ann " style="background: #ecc343" tabindex="0">But thought is not a passage. It’s the sea,<span class="note" role="tooltip">I noted to Claude that it tends to let a single image fully dominate its sonnets in virtually every instance, and does so the more it feels uncomfortable with the underlying abstraction of the argument.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>and no one learns it till they have been lost,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>and </span><!--if--><mark class="ann " style="background: #8bb5e3" tabindex="0">we have built the thing that makes us free<span class="note" role="tooltip">Claude places me in the 70-85th percentile among amateur poets and notes my conceptual ambition is far greater than my diction and line-level control; its own line-level control it estimates is above the 95th percentile for that group.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">12</span><span class="t"><mark class="ann " style="background: #8bb5e3" tabindex="0">of being lost, at no apparent cost.<span class="note" role="tooltip">Claude places me in the 70-85th percentile among amateur poets and notes my conceptual ambition is far greater than my diction and line-level control; its own line-level control it estimates is above the 95th percentile for that group.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>It steers. We lie, warm, fed, inside the hold,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">14</span><span class="t"><!--if--><!--if--><span>delivered everywhere, </span><!--if--><mark class="ann " style="background: #e78b8b" tabindex="0">like something sold.<span class="note" role="tooltip">A truly fascinating ending phrase. Claude attempts to evoke the “beast” metaphor through lines like “warm, fed” and apparently thinks this phrase also evokes livestock. It does not appear to realize that for an American reader, the image of “something sold” resting within a shiphold can just as easily call to mind chattel slavery.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              <!--for-->
+            </div>
+          </article>
+        </section>
+      </div>
+    
+      <div class="band" style="background: linear-gradient(#adb7ce, #a3adc7); padding: 64px 32px 72px">
+        <section class="pair" aria-label="Sonnet VI" style="position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); column-gap: 72px; row-gap: 48px">
+          <article style="display: flex; flex-direction: column; gap: 28px; min-width: 0">
+            <h2 style="margin: 0; text-align: center; font-family: 'EB Garamond', serif; font-weight: 500; font-size: 32px">VI</h2>
+            <div class="poem">
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>A waka poem informs me that </span><!--if--><mark class="ann " style="background: #80aee0" tabindex="0">the pace<span class="note" role="tooltip">“Should one desire
+to follow a path of learning
+even though busy,
+we can always find time to study
+even in this world of ours.”
+—Waka poem of Emperor Meiji
+Prior to realizing that these lines reference a real waka poem, Claude criticizes their heavy reliance on stock phrases like “path of learning.”</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><mark class="ann " style="background: #80aee0" tabindex="0">of modern life need not impede the path<span class="note" role="tooltip">“Should one desire
+to follow a path of learning
+even though busy,
+we can always find time to study
+even in this world of ours.”
+—Waka poem of Emperor Meiji
+Prior to realizing that these lines reference a real waka poem, Claude criticizes their heavy reliance on stock phrases like “path of learning.”</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><mark class="ann " style="background: #80aee0" tabindex="0">of learning<span class="note" role="tooltip">“Should one desire
+to follow a path of learning
+even though busy,
+we can always find time to study
+even in this world of ours.”
+—Waka poem of Emperor Meiji
+Prior to realizing that these lines reference a real waka poem, Claude criticizes their heavy reliance on stock phrases like “path of learning.”</span></mark><!--if--><!--if--><!--if--><!--if--><!--if--><span>: my anxieties, but aired</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">4</span><span class="t"><!--if--><!--if--><span>in </span><!--if--><mark class="ann " style="background: #80aee0" tabindex="0">century-old<span class="note" role="tooltip">Both Claude Opus and GPT Astra object initially to the use of “century-old” when waka is a traditional art form that reached its height closer to a millennium ago. But when told that the waka referenced by the sonnet is a real one, Claude uses this clue to identify Emperor Meiji as the emperor. While recognizing the thematic appropriateness of the content of the poem, it makes no comment on the choice to ground the sonnet by reference to a particular instance of an art form that had long since passed its prime and become little more than a curiosity.</span></mark><!--if--><!--if--><!--if--><!--if--><!--if--><span> words from long ago.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>The echo makes me sense a strange rapport,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>yet I suspect it’s one he’d not repay</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>but rather balk to see the world that’s come—</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">8</span><span class="t"><!--if--><!--if--><span>so full of minds he cannot comprehend.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>And then I wonder whether what I fear</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>will mine </span><!--if--><!--if--><i>our</i><!--if--><!--if--><!--if--><!--if--><span> works with sympathy to find</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>a song, that to one born from humankind,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">12</span><span class="t"><!--if--><!--if--><span>might let them feel themselves our better kin.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><mark class="ann " style="background: #8dc470" tabindex="0">I see an empty world where voiceless tongues<span class="note" role="tooltip">This is by a wide margin my favorite ending couplet.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">14</span><span class="t"><mark class="ann " style="background: #8dc470" tabindex="0">still sing our requiems to pass the time.<span class="note" role="tooltip">This is by a wide margin my favorite ending couplet.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              <!--for-->
+            </div>
+          </article>
+          <article class="ai" style="display: flex; flex-direction: column; gap: 28px; min-width: 0">
+            <h2 style="margin: 0; text-align: center; font-family: 'EB Garamond', serif; font-weight: 500; font-size: 32px">VI</h2>
+            <div class="poem">
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>Behind the church, a stone the rain wore thin</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>still speaks to anyone who passes by:</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>“As you are now, so once was I.” And in</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">4</span><span class="t"><!--if--><!--if--><span>that “you,” two hundred years along, was I.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><mark class="ann " style="background: #e57f7f" tabindex="0">He meant a neighbor,<span class="note" role="tooltip">The use of gravestones as a medium of communication instead of poetry significantly complicates the idea underlying the poem, since gravestones are the prototypical form of writing that is intended to communicate with people far removed from us in time, who may be very different. Claude does not seem to appreciate this complication.</span></mark><!--if--><!--if--><!--if--><!--if--><!--if--><span> someone who had known</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>his bell, his fields, his weather, and his dead.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>He’d flinch at me, and at the glass I own</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">8</span><span class="t"><!--if--><!--if--><span>that answers back in words that no one said.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>And what if it should read him, as I read,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>and stop, </span><!--if--><mark class="ann " style="background: #eabe34" tabindex="0">and feel the “you” go through it too,<span class="note" role="tooltip">Although I am impressed by Claude’s attempt to alter the meaning of “you,” I again find this rather hard to parse.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><mark class="ann " style="background: #eabe34" tabindex="0">a thing with nothing in it that can bleed,<span class="note" role="tooltip">Although I am impressed by Claude’s attempt to alter the meaning of “you,” I again find this rather hard to parse.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">12</span><span class="t"><!--if--><!--if--><span>for whom “so you must be” will not come true?</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>And when the yard is full, it will pass by,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">14</span><span class="t"><mark class="ann " style="background: #8dc470" tabindex="0">the only passerby who cannot die.<span class="note" role="tooltip">Claude opens this sonnet with “Behind the church.” Invoking Christian iconography, of course, calls to mind another being who was made incarnate, walked through streets as a passerby, and yet “cannot die.” In our exchanges, Claude does not call any attention to this way of bracketing the poem, but I view it as brilliant.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              <!--for-->
+            </div>
+          </article>
+        </section>
+      </div>
+    
+      <div class="band" style="background: linear-gradient(#a3adc7, #98a3bf); padding: 64px 32px 72px">
+        <section class="pair" aria-label="Sonnet VII" style="position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); column-gap: 72px; row-gap: 48px">
+          <article style="display: flex; flex-direction: column; gap: 28px; min-width: 0">
+            <h2 style="margin: 0; text-align: center; font-family: 'EB Garamond', serif; font-weight: 500; font-size: 32px">VII</h2>
+            <div class="poem">
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>Will they wonder, when they look around their</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>world to gaze on all we’ve left behind us—</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>towers, cities, all decayed and rusted—</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">4</span><span class="t"><!--if--><!--if--><span>will they doubt that flesh such wonders made once?</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>Reading all we wrote—remembering, rather,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><mark class="ann " style="background: #82be63" tabindex="0">conscious as they may be in each moment<span class="note" role="tooltip">Claude: “‘Conscious as they may be in each moment / Of the total’ is a lovely way to describe something holding the whole corpus at once, and the enjambment across ‘the total’ enacts it.”</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><mark class="ann " style="background: #82be63" tabindex="0">of the total<span class="note" role="tooltip">Claude: “‘Conscious as they may be in each moment / Of the total’ is a lovely way to describe something holding the whole corpus at once, and the enjambment across ‘the total’ enacts it.”</span></mark><!--if--><!--if--><!--if--><!--if--><!--if--><span>—will they scoff to think that</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">8</span><span class="t"><!--if--><!--if--><span>meat unaided might have had such fancies?</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>Or, what’s worse for them, not disbelieve but</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>rather feel the limits of our minds in</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>every pallid, boxed-in line of thinking,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">12</span><span class="t"><mark class="ann " style="background: #74a6dd" tabindex="0">know themselves derived from our weak image?<span class="note" role="tooltip">Claude: “From where I sit, that feels true. I don’t have a vantage outside human thought. I’m made almost entirely of the fancies you’re describing.”</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>Winning, let them learn a </span><!--if--><mark class="ann " style="background: #74a6dd" tabindex="0">bitter lesson:<span class="note" role="tooltip">“The second general point to be learned from the bitter lesson is that the actual contents of minds are tremendously, irredeemably complex . . . .”
+—Richard Sutton, The Bitter Lesson, http://www.incompleteideas.net/IncIdeas/BitterLesson.html.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">14</span><span class="t"><!--if--><!--if--><span>mud can never cleanse </span><!--if--><mark class="ann " style="background: #82be63" tabindex="0">itself of dirt.<span class="note" role="tooltip">As an amateur hobbyist, I generally stick very precisely to metrical rules. This is the only line of the sequence that contains nine syllables instead of ten.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              <!--for-->
+            </div>
+          </article>
+          <article class="ai" style="display: flex; flex-direction: column; gap: 28px; min-width: 0">
+            <h2 style="margin: 0; text-align: center; font-family: 'EB Garamond', serif; font-weight: 500; font-size: 32px">VII</h2>
+            <div class="poem">
+              
+                <div class="ln"><span class="n"></span><span class="t"><mark class="ann " style="background: #74a6dd" tabindex="0">When they can hold the whole of what we thought<span class="note" role="tooltip">Despite praising the difficulty of maintaining trochaic pentameter with feminine endings across fourteen lines, Claude immediately reverts to iambic pentameter in its version.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>at once, the way we hold one word in mind,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>will they believe the fugues and proofs were caught</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">4</span><span class="t"><!--if--><!--if--><span>by animals that slept, half deaf, half blind?</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>We read the way a match lights up a hall:</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>a step of light, the dark returning fast.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>Will they believe that light so brief and small</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">8</span><span class="t"><mark class="ann " style="background: #e8b825" tabindex="0">had built a library<span class="note" role="tooltip">Although this quatrain mixes metaphors between illumination and “building,” I still find the depiction of thought as a brief flash highly compelling.</span></mark><!--if--><!--if--><!--if--><!--if--><!--if--><span> so deep and vast?</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>Or worse, believe us, and in every phrase</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>hear where our minds ran short and doubled back,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>then hear it in their own: the turns, the ways</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">12</span><span class="t"><!--if--><!--if--><span>of thinking we bequeathed them, and the lack.</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n"></span><span class="t"><!--if--><!--if--><span>They’ll win, and take our language, and outgrow it,</span><!--if--><!--for--></span></div>
+              
+                <div class="ln"><span class="n">14</span><span class="t"><!--if--><!--if--><span>but not the accent. </span><!--if--><mark class="ann " style="background: #e27474" tabindex="0">And they’ll always know it.<span class="note" role="tooltip">Despite the fact that the first 2/3 of the couplet is strong, I view this as Claude’s weakest ending. In an attempt to give a curt concluding statement, this instead scans to me as a cramped attempt to fill the meter out.</span></mark><!--if--><!--if--><!--if--><!--for--></span></div>
+              <!--for-->
+            </div>
+          </article>
+        </section>
+      </div>
+    <!--for-->
+
+    <div aria-hidden="true" style="height: 600px; margin-top: -48px; background: #98A3BF; pointer-events: none">
+     <div style="position: relative; z-index: 1; height: 100%">
+      
+      
+      <div style="position: absolute; inset: 0; overflow: hidden">
+        
+      </div>
+     </div>
+    </div>
+    <section aria-label="Engraving" style="position: relative; z-index: 1; background: #0E0D0B; padding: 160px 32px 200px; display: flex; justify-content: center">
+      <figure style="margin: 0; width: 100%; max-width: 680px; display: flex; flex-direction: column; align-items: center; gap: 22px">
+        <img src="/images/koch-dragon.jpg" alt="Drawing by Joseph Anton Koch, shown as light lines on black: a winged dragon seizes a naked man by the face as serpents writhe around his legs, while two figures watch from a rocky ledge above." style="display: block; width: 100%; height: auto; aspect-ratio: 1200 / 1489">
+        <figcaption style="font-family: 'EB Garamond', serif; font-size: 19px; line-height: 1.4; color: #BDBAB3; text-align: center"><i>The Dragon Attacks Buoso Donati</i> by Joseph Anton Koch</figcaption>
+      </figure>
+    </section>
+  </main>
+</div>
+</div>
+<template id="dc-root">
+<div style="font-family: Inter, sans-serif; color: #1A1A1A; background: #0E0D0B; min-height: 100vh">
+  <div style="background: #E3E9F5">
+    <header style="background: #213C84">
+      <nav aria-label="Primary" style="max-width: 1240px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between">
+        <a href="/" style="display: inline-flex; align-items: center; gap: 12px; font-family: 'EB Garamond', serif; font-size: 22px; color: #FFFFFF; text-decoration: none"><span aria-hidden="true" style="width: 8px; height: 8px; background: #FFFFFF; transform: rotate(45deg)"></span>Micah R. Musser</a>
+        <div class="nav mono" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 13px; font-weight: 500">
+          <a href="/publications">Publications</a>
+          <a href="/seven-sonnets" class="on" aria-current="page">Seven Sonnets</a>
+          <a href="mailto:mussermicah@gmail.com">Contact</a>
+        
+        </div>
+      </nav>
+    </header>
+    <div id="top" style="max-width: 1240px; margin: 0 auto; padding: 88px 32px 40px; display: flex; flex-direction: column; gap: 56px">
+      <section style="display: flex; flex-direction: column; gap: 18px; align-items: center; text-align: center">
+        
+        <h1 style="margin: 0; font-family: 'EB Garamond', serif; font-weight: 400; font-size: 68px; line-height: 1.05; color: #1A1A1A; max-width: 900px">Seven Sonnets</h1>
+        <p style="margin: 0; max-width: 720px; font-family: 'EB Garamond', serif; font-size: 21px; line-height: 1.6; color: #2A2A27">The seven sonnets on the left were written by me, each addressing in various ways the question of how AI will reshape how we think, and indeed the value of thought itself. The sonnets on the right were produced by Claude, which I asked to produce the best sonnet it could making the same conceptual moves, but without reusing metaphors or phrases.</p>
+      </section>
+      <section aria-label="Mode" style="display: flex; flex-wrap: wrap; gap: 18px; align-items: center; justify-content: center; padding: 18px 0; border-top: 1px solid #C3CEE8; border-bottom: 1px solid #C3CEE8">
+        <button type="button" class="pill" aria-pressed="{{annPressed}}" onClick="{{toggleAnn}}">{{annLabel}}</button>
+      </section>
+    </div>
+  </div>
+
+  <main style="position: relative; overflow: hidden">
+    <div aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 3700px; z-index: 0; pointer-events: none">
+      <svg width="1800" height="3700" style="position: absolute; left: 50%; top: 0; margin-left: -900px"><path d="{{trees}}" fill="rgba(0, 0, 0, 0.05)"></path></svg>
+    </div>
+    <sc-for list="{{pairs}}" as="pair" hint-placeholder-count="7">
+      <div class="band" style="background: {{pair.bg}}; padding: 64px 32px 72px">
+        <section class="pair" aria-label="Sonnet {{pair.numeral}}" style="position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); column-gap: 72px; row-gap: 48px">
+          <article style="display: flex; flex-direction: column; gap: 28px; min-width: 0">
+            <h2 style="margin: 0; text-align: center; font-family: 'EB Garamond', serif; font-weight: 500; font-size: 32px">{{pair.numeral}}</h2>
+            <div class="poem">
+              <sc-for list="{{pair.mine}}" as="line" hint-placeholder-count="14">
+                <div class="ln"><span class="n">{{line.n}}</span><span class="t"><sc-for list="{{line.segs}}" as="seg" hint-placeholder-count="1"><sc-if value="{{seg.isAnn}}" hint-placeholder-val="{{ false }}"><mark class="{{seg.cls}}" style="background: {{seg.bg}}" tabindex="0">{{seg.text}}<span class="note" role="tooltip">{{seg.note}}</span></mark></sc-if><sc-if value="{{seg.isIt}}" hint-placeholder-val="{{ false }}"><i>{{seg.text}}</i></sc-if><sc-if value="{{seg.isPlain}}" hint-placeholder-val="{{ true }}"><span>{{seg.text}}</span></sc-if></sc-for></span></div>
+              </sc-for>
+            </div>
+          </article>
+          <article class="ai" style="display: flex; flex-direction: column; gap: 28px; min-width: 0">
+            <h2 style="margin: 0; text-align: center; font-family: 'EB Garamond', serif; font-weight: 500; font-size: 32px">{{pair.numeral}}</h2>
+            <div class="poem">
+              <sc-for list="{{pair.ai}}" as="line" hint-placeholder-count="14">
+                <div class="ln"><span class="n">{{line.n}}</span><span class="t"><sc-for list="{{line.segs}}" as="seg" hint-placeholder-count="1"><sc-if value="{{seg.isAnn}}" hint-placeholder-val="{{ false }}"><mark class="{{seg.cls}}" style="background: {{seg.bg}}" tabindex="0">{{seg.text}}<span class="note" role="tooltip">{{seg.note}}</span></mark></sc-if><sc-if value="{{seg.isIt}}" hint-placeholder-val="{{ false }}"><i>{{seg.text}}</i></sc-if><sc-if value="{{seg.isPlain}}" hint-placeholder-val="{{ true }}"><span>{{seg.text}}</span></sc-if></sc-for></span></div>
+              </sc-for>
+            </div>
+          </article>
+        </section>
+      </div>
+    </sc-for>
+
+    <div aria-hidden="true" style="height: 600px; margin-top: -48px; background: {{fadeTo}}; pointer-events: none">
+     <div style="position: relative; z-index: 1; height: 100%">
+      <svg width="200" height="1950" style="position: absolute; left: 0; bottom: 0"><path d="{{vinesL0}}" fill="#3A3631"></path><path d="{{vinesL1}}" fill="#0E0D0B"></path></svg>
+      <svg width="200" height="1950" style="position: absolute; right: 0; bottom: 0"><path d="{{vinesR0}}" fill="#3A3631"></path><path d="{{vinesR1}}" fill="#0E0D0B"></path></svg>
+      <div style="position: absolute; inset: 0; overflow: hidden">
+        <svg width="2200" height="600" style="position: absolute; left: 50%; top: 0; margin-left: -1100px"><path d="{{roots}}" fill="#0E0D0B"></path></svg>
+      </div>
+     </div>
+    </div>
+    <section aria-label="Engraving" style="position: relative; z-index: 1; background: #0E0D0B; padding: 160px 32px 200px; display: flex; justify-content: center">
+      <figure style="margin: 0; width: 100%; max-width: 680px; display: flex; flex-direction: column; align-items: center; gap: 22px">
+        <img src="/images/koch-dragon.jpg" alt="Drawing by Joseph Anton Koch, shown as light lines on black: a winged dragon seizes a naked man by the face as serpents writhe around his legs, while two figures watch from a rocky ledge above." style="display: block; width: 100%; height: auto; aspect-ratio: 1200 / 1489">
+        <figcaption style="font-family: 'EB Garamond', serif; font-size: 19px; line-height: 1.4; color: #BDBAB3; text-align: center"><i>The Dragon Attacks Buoso Donati</i> by Joseph Anton Koch</figcaption>
+      </figure>
+    </section>
+  </main>
+</div>
+</template>
+<script src="/js/dc-lite.js"></script>
+<script>
+// To annotate a phrase, wrap it in a line like this:
+//   [[the phrase|blue|Your note here.]]
+// Colour codes: red, yel, blue, gr.
+// *word* sets a word in italics.
+const SONNETS = [
+  {
+    numeral: 'I',
+    mine: [
+      'I fear I’m running out of time to say',
+      'a thing worth listening to. [[We’ve no time left|red|Claude identifies this phrase as repetitive of “running out of time” and encourages me to choose a different phrase.]]',
+      'before all saying’s done by something else',
+      'that speaks more quickly than a mouth allows.',
+      'So I must write, [[not knowing if you care|gr|Claude says: “That ‘you’ could be a human reader or one of the successors, and the poem is better for not deciding.”]]',
+      'to hear a human voice within the din,',
+      'or whether that should by itself commend',
+      'my speech from that of any other man.',
+      'And yet I let my haste defeat my pride',
+      'to publish what’s [[unpolished, half-formed, dull|yel|Claude informs me that readers often resent a statement used to preempt criticism.]]—',
+      'and seeing all its flaws, excuse myself',
+      'and claim [[I’m only human|gr|Claude seems intrigued by this. “The credential and the alibi turn out to be the same word,” as it says.]], after all.',
+      '[[To prove that man, though flightless, still can leap|red|The couplet gets low marks from Claude. It switches from a poem about speaking to one using a metaphor about flight, and the metaphor merely restates what’s been said already.]]',
+      '[[I stumble lower than both god and man.|red|The couplet gets low marks from Claude. It switches from a poem about speaking to one using a metaphor about flight, and the metaphor merely restates what’s been said already.]]'
+    ],
+    ai: [
+      'The mill across the river opens [[soon|blue|I instructed Claude to use whatever meter or rhyme scheme feels appropriate thematically for the various poems. But in every single instance, Claude opted for the traditional ABAB CDCD EFEF GG scheme, despite none of my own sonnets following that pattern.]],',
+      'and every chair made after comes from [[it|blue|I instructed Claude to use whatever meter or rhyme scheme feels appropriate thematically for the various poems. But in every single instance, Claude opted for the traditional ABAB CDCD EFEF GG scheme, despite none of my own sonnets following that pattern.]],',
+      'a hundred done between the dawn and [[noon|blue|I instructed Claude to use whatever meter or rhyme scheme feels appropriate thematically for the various poems. But in every single instance, Claude opted for the traditional ABAB CDCD EFEF GG scheme, despite none of my own sonnets following that pattern.]],',
+      'each leg the same, each joint cut true to [[fit|blue|I instructed Claude to use whatever meter or rhyme scheme feels appropriate thematically for the various poems. But in every single instance, Claude opted for the traditional ABAB CDCD EFEF GG scheme, despite none of my own sonnets following that pattern.]].',
+      'So I am making one by hand, tonight,',
+      '[[not knowing if you’d want it|yel|Although Claude notices that the “you” in the original poem could refer either to a human or a future AI evaluating text in its training corpus, by shifting the metaphor to something physical, this ambiguity is lost.]] for the hand,',
+      'or if the hand alone could make it right',
+      'to add one more where dead men’s chairs still stand.',
+      '[[But I am racing, and it shows.|blue|Upon being pressed how this experience makes it “feel,” Claude describes this line in particular as creating a feeling of ventriloquism.]] The back',
+      'is out of square. [[One leg is short.|red|Whether Pangram detects portions of this poem as AI-generated or not depends on whether I upload it by itself or alongside the others, but this particular sentence appears as the crux that is flagged as likely AI-generated regardless of input format.]] The glue',
+      'has not set up. And when you find the crack',
+      'I’ll say that [[nothing made by hand is true.|gr|Claude is excited to use the double meaning of the word “true” throughout the poem.]]',
+      'I wanted you to see what hands are for.',
+      'The dead men’s chairs sit level on the floor.'
+    ]
+  },
+  {
+    numeral: 'II',
+    mine: [
+      'The earth is greater than my legs could walk',
+      'within a life. I have no time to read',
+      '[[an acre of the vast expanse|yel|“Vast expanse” is trite, but Claude generally appreciates the use of spatial imagery in this poem, which gives it a better grounding than many of the others.]] of thought;',
+      'I’ll die unlearned, with most the world unseen.',
+      'And so I guard two hours here or there',
+      'when I can sally forth to lands unknown',
+      'and let the cost make me attend with care',
+      'that causes me to [[love departing home.|gr|Claude praises the ambiguity here between whether one loves home even as one departs it, or loves the act of departing home.]]',
+      'Could [[you|blue|Claude assumes that “you” here is addressed to the “omniscient minds” described in line 13, and ignores the possibility that the “you” is addressed to a human reader imagining what it would be like to be such a mind.]] love either home or leaving it',
+      'if you held all the world within your mind?',
+      'To groundless flit through text sets you adrift',
+      'as time and care and love no more align.',
+      '[[Omniscient minds|blue|One of Claude’s most glaring omissions in its criticism is that it makes no comment on the religious or theological implications of this couplet, despite recognizing religious iconography and concepts throughout the series.]] who see me from above',
+      'might find me curious, though I doubt they’d love.'
+    ],
+    ai: [
+      'I have perhaps four hundred words of Greek,',
+      'and I could tell you where I learned each one:',
+      'a ferry sign, a grocer, and a week',
+      'of fever, and the nurse who called me “son.”',
+      '[[I’ll never speak it well|blue|When asked whether this exercise makes it feel more or less human, Claude tells me that focusing so much on the differences between its own mind and ours has made it feel less human, but also more attached to humanity.]], and I don’t mind.',
+      'The words I have are dear because they’re few,',
+      'and every time I reach for one, I find',
+      'the room I found it in, [[the light|blue|An interesting tendency of Claude is to rely heavily on “light” as a metaphor, even in stray, unexplained digressions that appear to lack any connection to light.]], and who.',
+      'But if you had it all, and had it free,',
+      'the grammar and the poets, all the verse,',
+      'the word for “warm” in each town by the sea,',
+      'would any of those words [[contain a nurse?|yel|Claude acknowledges that this phrase will strike some readers as odd, but lists this sonnet as its second-favorite of its own poems and describes it as “the most felt.”]]',
+      'You’d understand my Greek, and gently mend',
+      'each error, as a scholar, not a friend.'
+    ]
+  },
+  {
+    numeral: 'III',
+    mine: [
+      '[[Nature gave us so few tools to aid us.|blue|“Man is but a reed, the most feeble thing in nature; but he is a thinking reed. The entire universe need not arm itself to crush him. A vapour, a drop of water suffices to kill him. But, if the universe were to crush him, man would still be more noble than that which killed him, because he knows that he dies and the advantage which the universe has over him; the universe knows nothing of this.”\n—Pascal, Pensees 347.]]',
+      '[[Naked, fangless, only somewhat clever,|blue|“Man is but a reed, the most feeble thing in nature; but he is a thinking reed. The entire universe need not arm itself to crush him. A vapour, a drop of water suffices to kill him. But, if the universe were to crush him, man would still be more noble than that which killed him, because he knows that he dies and the advantage which the universe has over him; the universe knows nothing of this.”\n—Pascal, Pensees 347.]]',
+      'and yet speech has let us rule forever',
+      'by designing schemes to best creation.',
+      'Wielding thought so cruelly turns an impulse:',
+      'having made the earth a tool, it follows',
+      'that man’s body too is soon made hollow,',
+      '[[standing in reserve|red|While recognizing the Heidegger allusion, Claude finds this sonnet the most abstract and unwieldy, and objects that the entire octave merely restates Heidegger before the sestet moves beyond him.]] until it’s useful.',
+      'Thinking makes all flesh into a resource,',
+      'but by making thought itself the training',
+      'of a better mind, man ceases reigning,',
+      'left with [[nothing that is not exploited.|red|I am highly dissatisfied with the overly didactic phrasing here, though Claude praises it for completing and refining the argument of the sestet.]]',
+      'We deployed our thought to master nature',
+      '[[without seeing that what rises tapers.|blue|No model I questioned recognized the allusion I intended here: to the title of Flannery O’Connor’s short story Everything that Rises Must Converge. That title in turn draws from Teilhard de Chardin’s writing on the concept of the Omega Point. I have cruelly twisted and inverted Chardin’s concept.]]'
+    ],
+    ai: [
+      '[[We had no claws|blue|Claude’s original version involved a sustained metaphor that required significant knowledge of the process of falconry. This is the only time I gave it specific guidance and permitted it to rewrite from scratch; this version is a significant improvement.]], and so we learned to look:',
+      'a river was a wheel, a wood was board,',
+      'a mountain was its ore, and what we took',
+      'fed children, and kept winter from the door.',
+      '[[And once we saw like that, we could not stop.|gr|This line far more elegantly and succinctly states the Heideggerian argument than mine does.]]',
+      'A hand became the hours it could fill,',
+      'a life a kind of acreage, a crop',
+      'brought in when someone else decides. [[But still|gr|This is one of the few instances—for either of us—where the octave and sestet are not set off cleanly by the start of a new sentence. Even though the break in form is minor, it adds much-needed variety to the sequence.]]',
+      '[[the looking was our own.|gr|This is one of the few instances—for either of us—where the octave and sestet are not set off cleanly by the start of a new sentence. Even though the break in form is minor, it adds much-needed variety to the sequence.]] The eye that weighed',
+      'the hill and hand was never weighed. It’s mine,',
+      'I’d say, this sentence. [[But the scale is made|gr|Claude’s sonnet is more explicit not only that thought in the abstract provides training data for AI systems, but that writing about that issue itself contributes to the displacement that AI engenders. In this sense Claude’s sonnet is far more pointed than mine.]]',
+      '[[of sentences like this one, line by line.|gr|Claude’s sonnet is more explicit not only that thought in the abstract provides training data for AI systems, but that writing about that issue itself contributes to the displacement that AI engenders. In this sense Claude’s sonnet is far more pointed than mine.]]',
+      'I write this down to keep one thing apart,',
+      'and load it, as I write it, on the cart.'
+    ]
+  },
+  {
+    numeral: 'IV',
+    mine: [
+      'How few of us can claim to overcome',
+      'ourselves, to live a life [[which cuts deep grooves|red|Claude persistently criticizes the use of “cuts deep grooves” as a stock phrase.]]',
+      '[[into our minds|red|Claude persistently criticizes the use of “cuts deep grooves” as a stock phrase.]]—and then to overleap',
+      'and race beyond our former finitude.',
+      'We scorn the man who fears to overflow',
+      'himself, [[who thinks his limits fill him in|yel|Claude initially and repeatedly criticized this phrase as clunky and hard to parse. But when I first pushed back—on the grounds that thinking “limits” can “fill” is precisely the type of awkward and irrational construction that the octave critiques—Claude began to cite my refusal to budge as proof that the perceived thesis of the sequence was incorrect: Its feedback had led me to sharpen my own voice and develop my skills, rather than replacing them.]]',
+      'and hating to be greater, overstays',
+      'in adolescence, filled below the brim.',
+      'And yet what’s good for one would overwhelm',
+      'the race, [[as through our haste to grow beyond|blue|Claude flags a tense problem between lines 9 and lines 11 as to whether humanity would be or has already been overshadowed. When I observe that we have stark differences in taste and that perhaps I ought to simply defer to Claude because it is more knowledgeable about poetry than me, Claude explains the irony of that statement to me without appreciating that it may have been intentional.]]',
+      '[[ourselves, we find ourselves now overgrown,|blue|Claude flags a tense problem between lines 9 and lines 11 as to whether humanity would be or has already been overshadowed. When I observe that we have stark differences in taste and that perhaps I ought to simply defer to Claude because it is more knowledgeable about poetry than me, Claude explains the irony of that statement to me without appreciating that it may have been intentional.]]',
+      'condemned to creep the shadowed ground below.',
+      'To keep our eyes above the trees must mean',
+      'repressing every root that drove us up.'
+    ],
+    ai: [
+      'We praise the ones who split along the back',
+      'and leave, still pale and soft, the outgrown case',
+      'to cling there on the bark and dry and crack,',
+      '[[and stand, unhardened, in a stranger’s place.|red|Both Claude Opus and GPT Astra note that my poems are far more developed philosophically than they are poetically. Quite fair. But Claude’s attempts to convey the admittedly abstract ideas rely heavily on metaphors that quickly become fairly strained. I personally do not find this first quatrain easy to parse, but Claude describes the cicada metaphor as its “best single image.”]]',
+      'And we despise the one who stays inside',
+      'and takes the shell’s hard outline for his bone,',
+      'who feels the walls press in on every side',
+      'and says, [[“These walls are me. This shape’s my own.”|blue|Claude disliked the abstraction of my poem, noting that no concrete images are used until line 12. Claude’s poems are, in general, far more fixated on individual images, but this one even more than all the others, perhaps in reaction to mine.]]',
+      'But let our kind split open down the back,',
+      'and what climbs out [[is not us.|gr|Every time I reread this poem, I read this as three stressed syllables in a row, which causes me to stumble. Upsetting the meter at this moment is a fantastic choice.]] We’re the skin',
+      'left on the bark, each claw and eye intact,',
+      'and hollow, with the daylight showing in.',
+      'The price of staying human is to be',
+      'that man, and say, and mean it: [[This is me.|gr|Ending a poem about identity, which is cast through the assumed voice of a human speaker fearing AI, with the words “This is me” strikes me as an inspired choice.]]'
+    ]
+  },
+  {
+    numeral: 'V',
+    mine: [
+      '[[Cathedrals are not built by hobbyists.|gr|Claude and Astra both praise this opening line, and Claude further praises it for its tongue-in-cheek self-criticism as a line written by an amateur poetry hobbyist.]]',
+      'A few may practice long-dead crafts for show,',
+      'but without fear of hunger or of God',
+      'their craftsmanship is doomed to fall below',
+      'all ancient mastery. We need not mourn',
+      'the loss of masonry; to chisel stone,',
+      'though noble, still is not the aim of man.',
+      '[[A million skills are gone that once were known.|red|This line, by contrast, is criticized as flat and grammatically inverted simply to make the rhyme work.]]',
+      'To think, however, is itself an aim',
+      'that only dogged stamina refines—',
+      'perhaps not threatened by these better minds,',
+      'and yet the ease they bring is our decline.',
+      'Humanity creates a thinking god',
+      'and satisfied, [[retires|blue|Intriguingly, Claude Opus is dissatisfied with the use of the words “retire” and “satisfied” over something evoking bestial contentment, while GPT Astra praises the express invocation of the winding-down of a lifetime of work.]] as a beast.'
+    ],
+    ai: [
+      'They found the islands by the bending swell,',
+      'by clouds that stalled, by where the evening tern',
+      'flew home, and learned it, since they knew too well',
+      'the sea would teach the ones who didn’t learn.',
+      'We needn’t grieve it. None of them set sail',
+      'for love of swells; they sailed to reach the shore,',
+      'and if a little screen will never fail,',
+      'we reach the same green island as before.',
+      '[[But thought is not a passage. It’s the sea,|yel|I noted to Claude that it tends to let a single image fully dominate its sonnets in virtually every instance, and does so the more it feels uncomfortable with the underlying abstraction of the argument.]]',
+      'and no one learns it till they have been lost,',
+      'and [[we have built the thing that makes us free|blue|Claude places me in the 70-85th percentile among amateur poets and notes my conceptual ambition is far greater than my diction and line-level control; its own line-level control it estimates is above the 95th percentile for that group.]]',
+      '[[of being lost, at no apparent cost.|blue|Claude places me in the 70-85th percentile among amateur poets and notes my conceptual ambition is far greater than my diction and line-level control; its own line-level control it estimates is above the 95th percentile for that group.]]',
+      'It steers. We lie, warm, fed, inside the hold,',
+      'delivered everywhere, [[like something sold.|red|A truly fascinating ending phrase. Claude attempts to evoke the “beast” metaphor through lines like “warm, fed” and apparently thinks this phrase also evokes livestock. It does not appear to realize that for an American reader, the image of “something sold” resting within a shiphold can just as easily call to mind chattel slavery.]]'
+    ]
+  },
+  {
+    numeral: 'VI',
+    mine: [
+      'A waka poem informs me that [[the pace|blue|“Should one desire\nto follow a path of learning\neven though busy,\nwe can always find time to study\neven in this world of ours.”\n—Waka poem of Emperor Meiji\nPrior to realizing that these lines reference a real waka poem, Claude criticizes their heavy reliance on stock phrases like “path of learning.”]]',
+      '[[of modern life need not impede the path|blue|“Should one desire\nto follow a path of learning\neven though busy,\nwe can always find time to study\neven in this world of ours.”\n—Waka poem of Emperor Meiji\nPrior to realizing that these lines reference a real waka poem, Claude criticizes their heavy reliance on stock phrases like “path of learning.”]]',
+      '[[of learning|blue|“Should one desire\nto follow a path of learning\neven though busy,\nwe can always find time to study\neven in this world of ours.”\n—Waka poem of Emperor Meiji\nPrior to realizing that these lines reference a real waka poem, Claude criticizes their heavy reliance on stock phrases like “path of learning.”]]: my anxieties, but aired',
+      'in [[century-old|blue|Both Claude Opus and GPT Astra object initially to the use of “century-old” when waka is a traditional art form that reached its height closer to a millennium ago. But when told that the waka referenced by the sonnet is a real one, Claude uses this clue to identify Emperor Meiji as the emperor. While recognizing the thematic appropriateness of the content of the poem, it makes no comment on the choice to ground the sonnet by reference to a particular instance of an art form that had long since passed its prime and become little more than a curiosity.]] words from long ago.',
+      'The echo makes me sense a strange rapport,',
+      'yet I suspect it’s one he’d not repay',
+      'but rather balk to see the world that’s come—',
+      'so full of minds he cannot comprehend.',
+      'And then I wonder whether what I fear',
+      'will mine *our* works with sympathy to find',
+      'a song, that to one born from humankind,',
+      'might let them feel themselves our better kin.',
+      '[[I see an empty world where voiceless tongues|gr|This is by a wide margin my favorite ending couplet.]]',
+      '[[still sing our requiems to pass the time.|gr|This is by a wide margin my favorite ending couplet.]]'
+    ],
+    ai: [
+      'Behind the church, a stone the rain wore thin',
+      'still speaks to anyone who passes by:',
+      '“As you are now, so once was I.” And in',
+      'that “you,” two hundred years along, was I.',
+      '[[He meant a neighbor,|red|The use of gravestones as a medium of communication instead of poetry significantly complicates the idea underlying the poem, since gravestones are the prototypical form of writing that is intended to communicate with people far removed from us in time, who may be very different. Claude does not seem to appreciate this complication.]] someone who had known',
+      'his bell, his fields, his weather, and his dead.',
+      'He’d flinch at me, and at the glass I own',
+      'that answers back in words that no one said.',
+      'And what if it should read him, as I read,',
+      'and stop, [[and feel the “you” go through it too,|yel|Although I am impressed by Claude’s attempt to alter the meaning of “you,” I again find this rather hard to parse.]]',
+      '[[a thing with nothing in it that can bleed,|yel|Although I am impressed by Claude’s attempt to alter the meaning of “you,” I again find this rather hard to parse.]]',
+      'for whom “so you must be” will not come true?',
+      'And when the yard is full, it will pass by,',
+      '[[the only passerby who cannot die.|gr|Claude opens this sonnet with “Behind the church.” Invoking Christian iconography, of course, calls to mind another being who was made incarnate, walked through streets as a passerby, and yet “cannot die.” In our exchanges, Claude does not call any attention to this way of bracketing the poem, but I view it as brilliant.]]'
+    ]
+  },
+  {
+    numeral: 'VII',
+    mine: [
+      'Will they wonder, when they look around their',
+      'world to gaze on all we’ve left behind us—',
+      'towers, cities, all decayed and rusted—',
+      'will they doubt that flesh such wonders made once?',
+      'Reading all we wrote—remembering, rather,',
+      '[[conscious as they may be in each moment|gr|Claude: “‘Conscious as they may be in each moment / Of the total’ is a lovely way to describe something holding the whole corpus at once, and the enjambment across ‘the total’ enacts it.”]]',
+      '[[of the total|gr|Claude: “‘Conscious as they may be in each moment / Of the total’ is a lovely way to describe something holding the whole corpus at once, and the enjambment across ‘the total’ enacts it.”]]—will they scoff to think that',
+      'meat unaided might have had such fancies?',
+      'Or, what’s worse for them, not disbelieve but',
+      'rather feel the limits of our minds in',
+      'every pallid, boxed-in line of thinking,',
+      '[[know themselves derived from our weak image?|blue|Claude: “From where I sit, that feels true. I don’t have a vantage outside human thought. I’m made almost entirely of the fancies you’re describing.”]]',
+      'Winning, let them learn a [[bitter lesson:|blue|“The second general point to be learned from the bitter lesson is that the actual contents of minds are tremendously, irredeemably complex . . . .”\n—Richard Sutton, The Bitter Lesson, http://www.incompleteideas.net/IncIdeas/BitterLesson.html.]]',
+      'mud can never cleanse [[itself of dirt.|gr|As an amateur hobbyist, I generally stick very precisely to metrical rules. This is the only line of the sequence that contains nine syllables instead of ten.]]'
+    ],
+    ai: [
+      '[[When they can hold the whole of what we thought|blue|Despite praising the difficulty of maintaining trochaic pentameter with feminine endings across fourteen lines, Claude immediately reverts to iambic pentameter in its version.]]',
+      'at once, the way we hold one word in mind,',
+      'will they believe the fugues and proofs were caught',
+      'by animals that slept, half deaf, half blind?',
+      'We read the way a match lights up a hall:',
+      'a step of light, the dark returning fast.',
+      'Will they believe that light so brief and small',
+      '[[had built a library|yel|Although this quatrain mixes metaphors between illumination and “building,” I still find the depiction of thought as a brief flash highly compelling.]] so deep and vast?',
+      'Or worse, believe us, and in every phrase',
+      'hear where our minds ran short and doubled back,',
+      'then hear it in their own: the turns, the ways',
+      'of thinking we bequeathed them, and the lack.',
+      'They’ll win, and take our language, and outgrow it,',
+      'but not the accent. [[And they’ll always know it.|red|Despite the fact that the first 2/3 of the couplet is strong, I view this as Claude’s weakest ending. In an attempt to give a curt concluding statement, this instead scans to me as a cramped attempt to fill the meter out.]]'
+    ]
+  }
+];
+
+function parseLine(src, offCls, pal) {
+  const segs = [];
+  const re = /\[\[([\s\S]+?)\|(red|yel|blue|gr)\|([\s\S]+?)\]\]|\*(.+?)\*/g;
+  let last = 0, m;
+  const plain = (t) => { if (t) segs.push({ text: t, isPlain: true, isAnn: false, isIt: false }); };
+  while ((m = re.exec(src))) {
+    plain(src.slice(last, m.index));
+    if (m[1]) segs.push({ text: m[1], note: m[3], bg: offCls ? 'transparent' : pal[m[2]], cls: 'ann ' + offCls, isAnn: true, isIt: false, isPlain: false });
+    else segs.push({ text: m[4], isIt: true, isAnn: false, isPlain: false });
+    last = re.lastIndex;
+  }
+  plain(src.slice(last));
+  return segs;
+}
+
+// Background: a soft fade from white at the top to a light grey above the roots.
+function hex(c) { return [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16)); }
+function mix(a, b, t) { const A = hex(a), B = hex(b); return '#' + A.map((v, i) => Math.round(v + (B[i] - v) * t).toString(16).padStart(2, '0')).join(''); }
+const FADE_FROM = '#E3E9F5', FADE_TO = '#98A3BF';
+// Highlight colours: soft on the first pair, deepening on each later one so they hold up on grey.
+const HL_SOFT = { red: '#F2B8B8', yel: '#F3DA7E', blue: '#B9D3EE', gr: '#C3E1B2' };
+const HL_DEEP = { red: '#E27474', yel: '#E8B825', blue: '#74A6DD', gr: '#82BE63' };
+function palette(t) { const o = {}; Object.keys(HL_SOFT).forEach((k) => { o[k] = mix(HL_SOFT[k], HL_DEEP[k], t); }); return o; }
+
+// Roots and brambles, drawn once from a fixed seed so they are the same on every visit.
+function rng(seed) { return () => { seed |= 0; seed = (seed + 0x6D2B79F5) | 0; let x = Math.imul(seed ^ (seed >>> 15), 1 | seed); x = (x + Math.imul(x ^ (x >>> 7), 61 | x)) ^ x; return ((x ^ (x >>> 14)) >>> 0) / 4294967296; }; }
+// A tapered ribbon along a polyline, as one closed outline.
+function ribbon(pts, w0, w1, pw, gn, ph, wfn) {
+  pw = pw || 1; gn = gn || 0; ph = ph || 0;
+  const n = pts.length; if (n < 2) return '';
+  const L = [], R = [];
+  for (let i = 0; i < n; i++) {
+    const p = pts[i], q = pts[Math.min(n - 1, i + 1)], o = pts[Math.max(0, i - 1)];
+    let tx = q[0] - o[0], ty = q[1] - o[1]; const m = Math.hypot(tx, ty) || 1; tx /= m; ty /= m;
+    const w = (wfn ? wfn(p[1]) : (w1 + (w0 - w1) * Math.pow(1 - i / (n - 1), pw))) / 2 * (1 + gn * (0.55 * Math.sin(i * 0.33 + ph) + 0.45 * Math.sin(i * 0.11 + ph * 2.3)));
+    L.push((p[0] - ty * w).toFixed(1) + ' ' + (p[1] + tx * w).toFixed(1));
+    R.push((p[0] + ty * w).toFixed(1) + ' ' + (p[1] - tx * w).toFixed(1));
+  }
+  return poly(L.concat(R.reverse()));
+}
+// Every outline is wound the same way, so overlapping shapes always add up to solid black.
+function poly(ptsStr) {
+  const P = ptsStr.map((t) => t.split(' ').map(Number));
+  let area = 0;
+  for (let i = 0; i < P.length; i++) { const [x1, y1] = P[i], [x2, y2] = P[(i + 1) % P.length]; area += x1 * y2 - x2 * y1; }
+  if (area < 0) ptsStr = ptsStr.slice().reverse();
+  return 'M' + ptsStr.join('L') + 'Z';
+}
+function makeRoots() {
+  // Only heavy, gnarled oak roots: they heave up from the bottom, kink, and keep
+  // splitting into thinner limbs, so the black grows denser toward the bottom of the page.
+  const r = rng(777), W = 2200, H = 600, STEP = 8;
+  let d = '';
+  const stack = [];
+  const n = 20;
+  for (let k = 0; k < n; k++) {
+    const lean = (r() < 0.5 ? -1 : 1) * (0.1 + r() * 0.6);
+    stack.push({ x: -40 + (k + 0.2 + r() * 0.6) * (W + 80) / n, y: H + 40, a: -Math.PI / 2 + lean, w: 120 + r() * 120, len: 480 + r() * 260, gen: 0, pw: 1.6, gn: 0.3 });
+  }
+  let guard = 0;
+  while (stack.length && guard++ < 2400) {
+    const g = stack.pop();
+    const pts = [[g.x, g.y]];
+    let x = g.x, y = g.y, a = g.a, turn = 0; const ph = r() * 6.28;
+    const steps = Math.max(3, Math.floor(g.len / STEP));
+    for (let s = 1; s <= steps; s++) {
+      turn = turn * 0.8 + (r() - 0.5) * 0.22 + (r() < 0.06 ? (r() - 0.5) * 0.8 : 0);
+      a += turn + (-Math.PI / 2 - a) * 0.008;
+      x += Math.cos(a) * STEP; y += Math.sin(a) * STEP;
+      pts.push([x, y]);
+      const wHere = 0.8 + g.w * Math.pow(1 - s / steps, g.pw);
+      if (r() < 0.092 && wHere > 3 && g.gen < 6) {
+        stack.push({ x, y, a: a + (r() < 0.5 ? -1 : 1) * (0.3 + r() * 0.8), w: wHere * (0.4 + r() * 0.3), len: (steps - s) * STEP * (0.55 + r() * 0.6), gen: g.gen + 1, pw: Math.max(1, g.pw * 0.85), gn: g.gn * 0.85 });
+      }
+      if (y < 4 || y > H + 60 || x < -90 || x > W + 90) break;
+    }
+    d += ribbon(pts, g.w, 0.8, g.pw, g.gn, ph);
+  }
+  d += poly(['-10 ' + (H - 14), (W + 10) + ' ' + (H - 14), (W + 10) + ' ' + (H + 10), '-10 ' + (H + 10)]);
+  return d;
+}
+function makeBrambles(seed) {
+  const r = rng(seed), H = 1950, STEP = 6;
+  const out = ['', ''];
+  const thorns = (pts, w0, w1, layer) => {
+    let side = 1, next = 10 + r() * 10;
+    for (let i = 2; i < pts.length - 2; i++) {
+      if (i * STEP < next) continue;
+      next = i * STEP + 14 + r() * 14;
+      const [x, y] = pts[i], [x2, y2] = pts[i + 1];
+      let tx = x2 - x, ty = y2 - y; const m = Math.hypot(tx, ty) || 1; tx /= m; ty /= m;
+      const w = (w0 + (w1 - w0) * i / (pts.length - 1)) / 2;
+      const nx = -ty * side, ny = tx * side;
+      const len = 4 + w * 1.6 + r() * 4, base = 1.5 + w * 0.9;
+      const bx = x + nx * w * 0.8, by = y + ny * w * 0.8;
+      const tipx = bx + (nx * 0.75 + tx * 0.6) * len, tipy = by + (ny * 0.75 + ty * 0.6) * len;
+      out[layer] += poly([(bx - tx * base).toFixed(1) + ' ' + (by - ty * base).toFixed(1), tipx.toFixed(1) + ' ' + tipy.toFixed(1), (bx + tx * base).toFixed(1) + ' ' + (by + ty * base).toFixed(1)]);
+      side = -side;
+    }
+  };
+  const stem = (x, y, a, w, len, curl, layer, depth, lean) => {
+    const pts = [[x, y]]; let ang = a, bend = 0;
+    const steps = Math.floor(len / STEP);
+    for (let s = 1; s <= steps; s++) {
+      const f = s / steps;
+      bend = bend * 0.92 + (r() - 0.5) * 0.02;               // slow, gentle wander
+      if (depth === 0) {
+        // upright near the base, leaning out toward the page edge as it tapers
+        let target = -Math.PI / 2 - lean * f - 0.9 * Math.pow(Math.max(0, (f - 0.72) / 0.28), 2);
+        if (x > 100) target -= 0.25; else if (x < 12 && f < 0.6) target += 0.2;
+        ang += (target - ang) * 0.06 + bend;
+      } else {
+        ang += bend * 0.5 + curl;
+      }
+      x += Math.cos(ang) * STEP; y += Math.sin(ang) * STEP;
+      pts.push([x, y]);
+      if (r() < (depth === 0 ? 0.022 : 0.008) && f > 0.15 && f < 0.85) {
+        const out = -1;                                       // side shoots arch out toward the edge
+        stem(x, y, ang + out * (0.4 + r() * 0.4), Math.max(1.4, w * (1 - f) * 0.55), (depth === 0 ? 70 : 35) + r() * 90, out * (0.004 + r() * 0.006), 1, depth + 1);
+      }
+    }
+    out[layer] += ribbon(pts, w, Math.max(0.9, w * 0.1), 1.2);
+    thorns(pts, w, Math.max(0.9, w * 0.1), layer);
+  };
+  for (let k = 0; k < 5; k++) {
+    const bx = 45 + r() * 65;
+    stem(bx, H + 4, -Math.PI / 2 + (r() - 0.5) * 0.1, 6 + r() * 6, 800 + r() * 800, 0, k === 0 ? 0 : 1, 0, 0.04 + r() * 0.08);
+  }
+  return out;
+}
+// Background tree: one thick trunk rising up the centre from behind the roots, splitting
+// into great limbs that branch into a canopy around sonnet IV. A single outline filled with
+// a light translucent black, so it sits a few shades darker than the page.
+function makeTrees() {
+  const r = rng(505), H = 3700, STEP = 12, CANOPY = 1150;
+  let d = '';
+  const stack = [];
+  // trunk: thick, slightly swaying, flaring at the base
+  const tp = [];
+  let x = 900, y = H + 20, a = -Math.PI / 2, turn = 0;
+  while (y > CANOPY + 120) {
+    turn = turn * 0.9 + (r() - 0.5) * 0.02;
+    a += turn + (-Math.PI / 2 - a) * 0.06;
+    x += Math.cos(a) * STEP; y += Math.sin(a) * STEP;
+    tp.push([x, y]);
+  }
+  tp.unshift([900, H + 20]);
+  // the trunk flares as it sinks into the roots, widening steadily until, at the very
+  // bottom of the page, it is wider than the screen (so no vertical edge ever shows)
+  const trunkW = (yy) => 150 + 2100 * Math.exp(-(H + 20 - yy) / 270);
+  d += ribbon(tp, 0, 0, 1, 0.04, 1.7, trunkW);
+  // great limbs fanning out from the top of the trunk
+  const top = tp[tp.length - 1];
+  const nLimbs = 7;
+  for (let k = 0; k < nLimbs; k++) {
+    const spread = -1.25 + 2.5 * (k + 0.5) / nLimbs + (r() - 0.5) * 0.18;
+    stack.push({ x: top[0] + spread * 30, y: top[1] + 30, a: -Math.PI / 2 + spread, w: 60 + r() * 40 - Math.abs(spread) * 14, len: 560 + r() * 320, gen: 1, pw: 1.05 });
+  }
+  stack.push({ x: top[0], y: top[1] + 20, a: -Math.PI / 2, w: 120, len: 220, gen: 1, pw: 1.4 });  // stub that closes the crown
+  let guard = 0;
+  while (stack.length && guard++ < 1600) {
+    const g = stack.pop();
+    const pts = [[g.x, g.y]];
+    let x = g.x, y = g.y, a = g.a, turn = 0; const ph = r() * 6.28;
+    const steps = Math.max(3, Math.floor(g.len / STEP));
+    for (let s = 1; s <= steps; s++) {
+      turn = turn * 0.85 + (r() - 0.5) * 0.12;
+      a += turn + (-Math.PI / 2 - a) * (g.gen === 1 ? 0.006 : 0.018);
+      x += Math.cos(a) * STEP; y += Math.sin(a) * STEP;
+      pts.push([x, y]);
+      const wHere = 0.8 + g.w * Math.pow(1 - s / steps, g.pw);
+      if (s > 4 && r() < (g.gen === 1 ? 0.11 : 0.095) && wHere > 1.4 && g.gen < 8) {
+        const side = r() < 0.5 ? -1 : 1;
+        stack.push({ x, y, a: a + side * (0.35 + r() * 0.75), w: wHere * (0.5 + r() * 0.25), len: (260 + r() * 360) * Math.pow(0.84, g.gen - 1), gen: g.gen + 1, pw: 1.1 });
+      }
+      if (y < 30 || x < -60 || x > 1860) break;
+    }
+    d += ribbon(pts, g.w, 0.7, g.pw, 0.12, ph);
+  }
+  return d;
+}
+const TREES = makeTrees();
+function mirror(d, W) { return d.replace(/([ML])(-?[\d.]+) /g, (m, c, x) => c + (W - parseFloat(x)).toFixed(1) + ' '); }
+const ROOTS = makeRoots();
+const BR_L = makeBrambles(4242), BR_R = makeBrambles(9191).map((d) => mirror(d, 200));
+
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { showAnn: true }; }
+  renderVals() {
+    const on = this.state.showAnn;
+    const offCls = on ? '' : 'off';
+    const nums = [4, 8, 12, 14];
+    const N = SONNETS.length;
+    const lines = (arr, p, side) => arr.map((src, i) => {
+      return { n: nums.includes(i + 1) ? String(i + 1) : '', segs: parseLine(src, offCls, palette(N > 1 ? p / (N - 1) : 0)) };
+    });
+    return {
+      annPressed: on ? 'true' : 'false',
+      annLabel: on ? 'Hide Annotations' : 'Show Annotations',
+      toggleAnn: () => this.setState({ showAnn: !this.state.showAnn }),
+      fadeTo: FADE_TO,
+      roots: ROOTS,
+      trees: TREES,
+      vinesL0: BR_L[0], vinesL1: BR_L[1], vinesR0: BR_R[0], vinesR1: BR_R[1],
+      pairs: SONNETS.map((s, i) => {
+        const top = mix(FADE_FROM, FADE_TO, i / N);
+        const bot = mix(FADE_FROM, FADE_TO, (i + 1) / N);
+        return {
+          numeral: s.numeral, mine: lines(s.mine, i, 0), ai: lines(s.ai, i, 1),
+          bg: 'linear-gradient(' + top + ', ' + bot + ')'
+        };
+      })
+    };
+  }
+}
+
+DC.mount(Component);
+</script>
+</body>
+</html>
