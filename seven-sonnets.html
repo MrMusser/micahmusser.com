@@ -33,6 +33,15 @@ a{color:#23395B}a:hover{color:#16243B}
 .ai .note{left:auto;right:0}
 .ann.off .note{display:none}
 .pill{min-height:44px;padding:0 20px;border-radius:999px;border:1px solid #C9C8C1;background:#FFFFFF;color:#1A1A1A;font:500 14px Inter,sans-serif;cursor:pointer}.pill:hover{border-color:#1A1A1A}.pill.on{background:#1A1A1A;color:#FFFFFF;border-color:#1A1A1A}
+.pair{grid-template-columns:1fr 1fr}
+.narrow{display:none}
+@media (max-width:1015px){
+.pair{grid-template-columns:1fr}
+.wide{display:none}.narrow{display:inline}
+.vines{display:none}
+.note,.ai .note{position:fixed;left:12px;right:12px;top:auto;bottom:12px;width:auto;max-height:45vh;overflow:auto;z-index:50}
+}
+@media (max-width:480px){.poem{font-size:18px}.ln{gap:10px}.ln .n{width:16px}}
 </style>
 <style>@media (max-width:480px){.nav{gap:10px 22px !important}}</style>
 </head>
@@ -55,7 +64,7 @@ a{color:#23395B}a:hover{color:#16243B}
       <section style="display: flex; flex-direction: column; gap: 18px; align-items: center; text-align: center">
         
         <h1 style="margin: 0; font-family: 'EB Garamond', serif; font-weight: 400; font-size: 68px; line-height: 1.05; color: #1A1A1A; max-width: 900px">Seven Sonnets</h1>
-        <p style="margin: 0; max-width: 720px; font-family: 'EB Garamond', serif; font-size: 21px; line-height: 1.6; color: #2A2A27">The seven sonnets on the left were written by me, each addressing in various ways the question of how AI will reshape how we think, and indeed the value of thought itself. The sonnets on the right were produced by Claude, which I asked to produce the best sonnet it could making the same conceptual moves, but without reusing metaphors or phrases.</p>
+        <p style="margin: 0; max-width: 720px; font-family: 'EB Garamond', serif; font-size: 21px; line-height: 1.6; color: #2A2A27">The seven sonnets <span class="wide">on the left</span><span class="narrow">that come first in each pair</span> were written by me, each addressing in various ways the question of how AI will reshape how we think, and indeed the value of thought itself. The sonnets <span class="wide">on the right</span><span class="narrow">that follow them</span> were produced by Claude, which I asked to produce the best sonnet it could making the same conceptual moves, but without reusing metaphors or phrases.</p>
       </section>
       <section aria-label="Mode" style="display: flex; flex-wrap: wrap; gap: 18px; align-items: center; justify-content: center; padding: 18px 0; border-top: 1px solid #C3CEE8; border-bottom: 1px solid #C3CEE8">
         <button type="button" class="pill" aria-pressed="true">Hide Annotations</button>
@@ -69,7 +78,7 @@ a{color:#23395B}a:hover{color:#16243B}
     </div>
     
       <div class="band" style="background: linear-gradient(#e3e9f5, #d8dfed); padding: 64px 32px 72px">
-        <section class="pair" aria-label="Sonnet I" style="position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); column-gap: 72px; row-gap: 48px">
+        <section class="pair" aria-label="Sonnet I" style="position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; display: grid; column-gap: 72px; row-gap: 48px">
           <article style="display: flex; flex-direction: column; gap: 28px; min-width: 0">
             <h2 style="margin: 0; text-align: center; font-family: 'EB Garamond', serif; font-weight: 500; font-size: 32px">I</h2>
             <div class="poem">
@@ -142,7 +151,7 @@ a{color:#23395B}a:hover{color:#16243B}
       </div>
     
       <div class="band" style="background: linear-gradient(#d8dfed, #ced5e6); padding: 64px 32px 72px">
-        <section class="pair" aria-label="Sonnet II" style="position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); column-gap: 72px; row-gap: 48px">
+        <section class="pair" aria-label="Sonnet II" style="position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; display: grid; column-gap: 72px; row-gap: 48px">
           <article style="display: flex; flex-direction: column; gap: 28px; min-width: 0">
             <h2 style="margin: 0; text-align: center; font-family: 'EB Garamond', serif; font-weight: 500; font-size: 32px">II</h2>
             <div class="poem">
@@ -215,7 +224,7 @@ a{color:#23395B}a:hover{color:#16243B}
       </div>
     
       <div class="band" style="background: linear-gradient(#ced5e6, #c3cbde); padding: 64px 32px 72px">
-        <section class="pair" aria-label="Sonnet III" style="position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); column-gap: 72px; row-gap: 48px">
+        <section class="pair" aria-label="Sonnet III" style="position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; display: grid; column-gap: 72px; row-gap: 48px">
           <article style="display: flex; flex-direction: column; gap: 28px; min-width: 0">
             <h2 style="margin: 0; text-align: center; font-family: 'EB Garamond', serif; font-weight: 500; font-size: 32px">III</h2>
             <div class="poem">
@@ -290,7 +299,7 @@ a{color:#23395B}a:hover{color:#16243B}
       </div>
     
       <div class="band" style="background: linear-gradient(#c3cbde, #b8c1d6); padding: 64px 32px 72px">
-        <section class="pair" aria-label="Sonnet IV" style="position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); column-gap: 72px; row-gap: 48px">
+        <section class="pair" aria-label="Sonnet IV" style="position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; display: grid; column-gap: 72px; row-gap: 48px">
           <article style="display: flex; flex-direction: column; gap: 28px; min-width: 0">
             <h2 style="margin: 0; text-align: center; font-family: 'EB Garamond', serif; font-weight: 500; font-size: 32px">IV</h2>
             <div class="poem">
@@ -363,7 +372,7 @@ a{color:#23395B}a:hover{color:#16243B}
       </div>
     
       <div class="band" style="background: linear-gradient(#b8c1d6, #adb7ce); padding: 64px 32px 72px">
-        <section class="pair" aria-label="Sonnet V" style="position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); column-gap: 72px; row-gap: 48px">
+        <section class="pair" aria-label="Sonnet V" style="position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; display: grid; column-gap: 72px; row-gap: 48px">
           <article style="display: flex; flex-direction: column; gap: 28px; min-width: 0">
             <h2 style="margin: 0; text-align: center; font-family: 'EB Garamond', serif; font-weight: 500; font-size: 32px">V</h2>
             <div class="poem">
@@ -436,7 +445,7 @@ a{color:#23395B}a:hover{color:#16243B}
       </div>
     
       <div class="band" style="background: linear-gradient(#adb7ce, #a3adc7); padding: 64px 32px 72px">
-        <section class="pair" aria-label="Sonnet VI" style="position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); column-gap: 72px; row-gap: 48px">
+        <section class="pair" aria-label="Sonnet VI" style="position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; display: grid; column-gap: 72px; row-gap: 48px">
           <article style="display: flex; flex-direction: column; gap: 28px; min-width: 0">
             <h2 style="margin: 0; text-align: center; font-family: 'EB Garamond', serif; font-weight: 500; font-size: 32px">VI</h2>
             <div class="poem">
@@ -527,7 +536,7 @@ Prior to realizing that these lines reference a real waka poem, Claude criticize
       </div>
     
       <div class="band" style="background: linear-gradient(#a3adc7, #98a3bf); padding: 64px 32px 72px">
-        <section class="pair" aria-label="Sonnet VII" style="position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); column-gap: 72px; row-gap: 48px">
+        <section class="pair" aria-label="Sonnet VII" style="position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; display: grid; column-gap: 72px; row-gap: 48px">
           <article style="display: flex; flex-direction: column; gap: 28px; min-width: 0">
             <h2 style="margin: 0; text-align: center; font-family: 'EB Garamond', serif; font-weight: 500; font-size: 32px">VII</h2>
             <div class="poem">
@@ -610,12 +619,7 @@ Prior to realizing that these lines reference a real waka poem, Claude criticize
       </div>
      </div>
     </div>
-    <section aria-label="Engraving" style="position: relative; z-index: 1; background: #0E0D0B; padding: 160px 32px 200px; display: flex; justify-content: center">
-      <figure style="margin: 0; width: 100%; max-width: 680px; display: flex; flex-direction: column; align-items: center; gap: 22px">
-        <img src="/images/koch-dragon.jpg" alt="Drawing by Joseph Anton Koch, shown as light lines on black: a winged dragon seizes a naked man by the face as serpents writhe around his legs, while two figures watch from a rocky ledge above." style="display: block; width: 100%; height: auto; aspect-ratio: 1200 / 1489">
-        <figcaption style="font-family: 'EB Garamond', serif; font-size: 19px; line-height: 1.4; color: #BDBAB3; text-align: center"><i>The Dragon Attacks Buoso Donati</i> by Joseph Anton Koch</figcaption>
-      </figure>
-    </section>
+    <!--if-->
   </main>
 </div>
 </div>
@@ -637,7 +641,7 @@ Prior to realizing that these lines reference a real waka poem, Claude criticize
       <section style="display: flex; flex-direction: column; gap: 18px; align-items: center; text-align: center">
         
         <h1 style="margin: 0; font-family: 'EB Garamond', serif; font-weight: 400; font-size: 68px; line-height: 1.05; color: #1A1A1A; max-width: 900px">Seven Sonnets</h1>
-        <p style="margin: 0; max-width: 720px; font-family: 'EB Garamond', serif; font-size: 21px; line-height: 1.6; color: #2A2A27">The seven sonnets on the left were written by me, each addressing in various ways the question of how AI will reshape how we think, and indeed the value of thought itself. The sonnets on the right were produced by Claude, which I asked to produce the best sonnet it could making the same conceptual moves, but without reusing metaphors or phrases.</p>
+        <p style="margin: 0; max-width: 720px; font-family: 'EB Garamond', serif; font-size: 21px; line-height: 1.6; color: #2A2A27">The seven sonnets <span class="wide">on the left</span><span class="narrow">that come first in each pair</span> were written by me, each addressing in various ways the question of how AI will reshape how we think, and indeed the value of thought itself. The sonnets <span class="wide">on the right</span><span class="narrow">that follow them</span> were produced by Claude, which I asked to produce the best sonnet it could making the same conceptual moves, but without reusing metaphors or phrases.</p>
       </section>
       <section aria-label="Mode" style="display: flex; flex-wrap: wrap; gap: 18px; align-items: center; justify-content: center; padding: 18px 0; border-top: 1px solid #C3CEE8; border-bottom: 1px solid #C3CEE8">
         <button type="button" class="pill" aria-pressed="{{annPressed}}" onClick="{{toggleAnn}}">{{annLabel}}</button>
@@ -651,7 +655,7 @@ Prior to realizing that these lines reference a real waka poem, Claude criticize
     </div>
     <sc-for list="{{pairs}}" as="pair" hint-placeholder-count="7">
       <div class="band" style="background: {{pair.bg}}; padding: 64px 32px 72px">
-        <section class="pair" aria-label="Sonnet {{pair.numeral}}" style="position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); column-gap: 72px; row-gap: 48px">
+        <section class="pair" aria-label="Sonnet {{pair.numeral}}" style="position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; display: grid; column-gap: 72px; row-gap: 48px">
           <article style="display: flex; flex-direction: column; gap: 28px; min-width: 0">
             <h2 style="margin: 0; text-align: center; font-family: 'EB Garamond', serif; font-weight: 500; font-size: 32px">{{pair.numeral}}</h2>
             <div class="poem">
@@ -674,19 +678,21 @@ Prior to realizing that these lines reference a real waka poem, Claude criticize
 
     <div aria-hidden="true" style="height: 600px; margin-top: -48px; background: {{fadeTo}}; pointer-events: none">
      <div style="position: relative; z-index: 1; height: 100%">
-      <svg width="200" height="1950" style="position: absolute; left: 0; bottom: 0"><path d="{{vinesL0}}" fill="#3A3631"></path><path d="{{vinesL1}}" fill="#0E0D0B"></path></svg>
-      <svg width="200" height="1950" style="position: absolute; right: 0; bottom: 0"><path d="{{vinesR0}}" fill="#3A3631"></path><path d="{{vinesR1}}" fill="#0E0D0B"></path></svg>
+      <svg class="vines" width="200" height="1950" style="position: absolute; left: 0; bottom: 0"><path d="{{vinesL0}}" fill="#3A3631"></path><path d="{{vinesL1}}" fill="#0E0D0B"></path></svg>
+      <svg class="vines" width="200" height="1950" style="position: absolute; right: 0; bottom: 0"><path d="{{vinesR0}}" fill="#3A3631"></path><path d="{{vinesR1}}" fill="#0E0D0B"></path></svg>
       <div style="position: absolute; inset: 0; overflow: hidden">
         <svg width="2200" height="600" style="position: absolute; left: 50%; top: 0; margin-left: -1100px"><path d="{{roots}}" fill="#0E0D0B"></path></svg>
       </div>
      </div>
     </div>
+    <sc-if value="{{showEngraving}}" hint-placeholder-val="{{ false }}">
     <section aria-label="Engraving" style="position: relative; z-index: 1; background: #0E0D0B; padding: 160px 32px 200px; display: flex; justify-content: center">
       <figure style="margin: 0; width: 100%; max-width: 680px; display: flex; flex-direction: column; align-items: center; gap: 22px">
         <img src="/images/koch-dragon.jpg" alt="Drawing by Joseph Anton Koch, shown as light lines on black: a winged dragon seizes a naked man by the face as serpents writhe around his legs, while two figures watch from a rocky ledge above." style="display: block; width: 100%; height: auto; aspect-ratio: 1200 / 1489">
         <figcaption style="font-family: 'EB Garamond', serif; font-size: 19px; line-height: 1.4; color: #BDBAB3; text-align: center"><i>The Dragon Attacks Buoso Donati</i> by Joseph Anton Koch</figcaption>
       </figure>
     </section>
+    </sc-if>
   </main>
 </div>
 </template>
@@ -1141,6 +1147,8 @@ class Component extends DCLogic {
       return { n: nums.includes(i + 1) ? String(i + 1) : '', segs: parseLine(src, offCls, palette(N > 1 ? p / (N - 1) : 0)) };
     });
     return {
+      // The Koch drawing is hidden for now; set this to true to show it again (e.g. below a new poem).
+      showEngraving: false,
       annPressed: on ? 'true' : 'false',
       annLabel: on ? 'Hide Annotations' : 'Show Annotations',
       toggleAnn: () => this.setState({ showAnn: !this.state.showAnn }),
